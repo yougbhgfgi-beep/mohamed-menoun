@@ -773,7 +773,7 @@
           </span>
           <span class="polaroid__caption">
             <strong>${esc(m.title)}</strong>
-            <small>??</small>
+            <small>❤️</small>
           </span>
         </span>
         <span class="polaroid__open" aria-hidden="true">
@@ -807,7 +807,7 @@
       lastFocusedMemory = btn;
       img.src = m.image;
       img.alt = m.alt || m.title;
-      dateEl.textContent = "??";
+      dateEl.textContent = "❤️";
       titleEl.textContent = m.title;
       captionEl.textContent = m.caption;
       storyEl.textContent = m.story;
@@ -847,7 +847,7 @@
     list.innerHTML = stations
       .map((s, i) => {
         const controlId = "station-detail-" + i;
-        const label = s.label ? esc(s.label) : (s.date ? esc(ui.fmtDate(s.date)) : "??");
+        const label = s.label ? esc(s.label) : (s.date ? esc(ui.fmtDate(s.date)) : "💗");
         return `
         <li class="station" data-station="${i}">
           <button class="station__node" type="button" aria-expanded="false" aria-controls="${controlId}" aria-label="${esc(s.title)}">
