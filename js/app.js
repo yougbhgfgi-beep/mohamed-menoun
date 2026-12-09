@@ -223,7 +223,7 @@
 
     function wrong() {
       attempts++;
-      const list = cfg.password.wrongMessages || ["???? ???? ???? ???? ????."];
+      const list = cfg.password.wrongMessages || ["كلمة السر غلط، جربي تاني."];
       msg.textContent = list[(attempts - 1) % list.length];
       msg.classList.remove("is-error");
       void msg.offsetWidth;
@@ -285,14 +285,14 @@
         const em = String(cfg.password.month || "1").replace(/^0+/, '');
         const ey = String(cfg.password.year || "2007");
         if (!dayIn.value || !monthIn.value || !yearIn.value) {
-          msg.textContent = "????? ??????? ???? ?? ???? ??";
+          msg.textContent = "اكتبي التاريخ كامل يا منون 💗";
           ( !dayIn.value ? dayIn : !monthIn.value ? monthIn : yearIn ).focus();
           return;
         }
         ok = (d === ed && m === em && y === ey);
       } else if (single) {
         const value = (single.value || "").trim().toLowerCase();
-        if (!value) { msg.textContent = "????? ???? ???? ????? ??"; single.focus(); return; }
+        if (!value) { msg.textContent = "اكتبي كلمة السر الأول 💗"; single.focus(); return; }
         ok = value === String(cfg.password.value).toLowerCase();
       }
       if (ok) success(); else wrong();
